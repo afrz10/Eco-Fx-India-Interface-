@@ -1,0 +1,265 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ECO FX — Messages</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-orange': '#FF6A13',
+        'brand-orange-light': '#FF8A3D',
+        'brand-orange-deep': '#D94E00',
+        'brand-yellow': '#FFD23F',
+        'orange-tint': '#FFEDE7',
+        'orange-tint-dark': '#361E12',
+        'yellow-tint': '#FFEFCC',
+        'success-tint': '#E6F5EE',
+        'error-tint': '#FDECEB',
+        'info-tint': '#EBF3FC',
+        'light-background': '#FAF8F6',
+        'light-surface': '#FFFFFF',
+        'light-surface-secondary': '#F4F1EE',
+        'light-on-surface': '#242321',
+        'light-on-surface-muted': '#76716C',
+        'light-primary': '#C54600',
+        'light-on-primary': '#FFFFFF',
+        'light-brand-accent': '#FF6A13',
+        'light-divider': '#EEEAE6',
+        'light-success': '#287A55',
+        'light-error': '#B74843',
+        'light-info': '#3E78BE',
+        'dark-background': '#171615',
+        'dark-surface': '#232220',
+        'dark-surface-secondary': '#2B2927',
+        'dark-on-surface': '#F8F6F3',
+        'dark-on-surface-muted': '#A6A19B',
+        'dark-primary': '#FF7830',
+        'dark-on-primary': '#171615',
+        'dark-brand-accent': '#FF7830',
+        'dark-divider': '#393633',
+        'dark-success': '#49BA83',
+        'dark-error': '#F16A61',
+        'dark-info': '#75A9EC',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '22px',
+        '2xl': '26px',
+        'header': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        '3xl': '32px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'tap': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'tap': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'tap': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>document.addEventListener('DOMContentLoaded', () => lucide.createIcons());</script>
+</head>
+<body class="bg-light-background text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] bg-light-background pb-3xl flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Header -->
+    <header class="px-xl pt-md pb-lg bg-light-background">
+      <!-- 9:41 Status Bar -->
+      <div class="flex items-center justify-between mb-xl">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg tabular-nums text-light-on-surface">9:41</span>
+        <div class="flex items-center gap-sm text-light-on-surface" aria-hidden="true">
+          <i data-lucide="signal" class="w-4 h-4"></i>
+          <i data-lucide="wifi" class="w-4 h-4"></i>
+          <i data-lucide="battery-full" class="w-4 h-4"></i>
+        </div>
+      </div>
+
+      <div class="flex items-start justify-between gap-md mb-lg">
+        <div class="flex flex-col gap-xs">
+          <h1 data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-light-on-surface">Messages</h1>
+          <p data-design-text-token="body-md" class="text-body-md text-light-on-surface-muted">Stay connected across your devices.</p>
+        </div>
+
+        <button data-component-id="button-icon-primary" data-component-type="button" data-component-variant="icon" type="button" aria-label="New message" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-primary text-light-on-primary transition-colors duration-tap ease-tap hover:bg-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange shrink-0">
+          <i data-lucide="square-pen" class="w-5 h-5" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <!-- Search Bar -->
+      <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="block">
+        <span class="sr-only">Search conversations</span>
+        <div class="relative flex items-center">
+          <span aria-hidden="true" class="absolute left-lg text-light-on-surface-muted pointer-events-none">
+            <i data-lucide="search" class="w-4 h-4"></i>
+          </span>
+          <input type="search" placeholder="Search devices or messages" class="w-full rounded-lg bg-light-surface border border-light-divider pl-3xl pr-lg py-md text-body-md text-light-on-surface placeholder:text-light-on-surface-muted focus:border-brand-orange focus:outline-none focus:ring-2 focus:ring-orange-tint">
+        </div>
+      </label>
+    </header>
+
+    <!-- Main Content -->
+    <main class="px-xl pb-3xl flex flex-col gap-lg">
+      <div class="flex items-center justify-between">
+        <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Recent conversations</h2>
+        <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary tabular-nums">2 unread</span>
+      </div>
+
+      <ul class="rounded-2xl bg-light-surface border border-light-divider divide-y divide-light-divider">
+        <!-- Conversation 1 (Unread) -->
+        <li>
+          <a href="#chat-windows" class="px-xl py-lg flex items-center gap-md hover:bg-light-surface-secondary transition-colors duration-tap ease-tap">
+            <div class="relative shrink-0">
+              <span class="w-12 h-12 rounded-md bg-info-tint text-light-info flex items-center justify-center" aria-hidden="true">
+                <i data-lucide="monitor" class="w-6 h-6"></i>
+              </span>
+              <span class="absolute -bottom-0.5 -right-0.5 w-3 h-3 rounded-full bg-light-success border-2 border-light-surface" aria-label="Online"></span>
+            </div>
+            <div class="flex-1 min-w-0 flex flex-col gap-xs">
+              <div class="flex items-center justify-between gap-sm">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">ThinkPad X1 Carbon</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary tabular-nums">9:38 AM</span>
+              </div>
+              <div class="flex items-center justify-between gap-sm">
+                <p data-design-text-token="body-md" class="text-body-md text-light-on-surface truncate">Sent studio_render_v3.jpg and 2 notes</p>
+                <span class="w-2.5 h-2.5 rounded-full bg-brand-orange shrink-0" aria-label="Unread"></span>
+              </div>
+            </div>
+          </a>
+        </li>
+
+        <!-- Conversation 2 (Unread) -->
+        <li>
+          <a href="#chat-macbook" class="px-xl py-lg flex items-center gap-md hover:bg-light-surface-secondary transition-colors duration-tap ease-tap">
+            <div class="relative shrink-0">
+              <span class="w-12 h-12 rounded-md bg-orange-tint text-light-primary flex items-center justify-center" aria-hidden="true">
+                <i data-lucide="laptop" class="w-6 h-6"></i>
+              </span>
+              <span class="absolute -bottom-0.5 -right-0.5 w-3 h-3 rounded-full bg-light-success border-2 border-light-surface" aria-label="Online"></span>
+            </div>
+            <div class="flex-1 min-w-0 flex flex-col gap-xs">
+              <div class="flex items-center justify-between gap-sm">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">MacBook Pro 14&#34;</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary tabular-nums">9:14 AM</span>
+              </div>
+              <div class="flex items-center justify-between gap-sm">
+                <p data-design-text-token="body-md" class="text-body-md text-light-on-surface truncate">Clipboard link: figma.com/file/eco-fx</p>
+                <span class="w-2.5 h-2.5 rounded-full bg-brand-orange shrink-0" aria-label="Unread"></span>
+              </div>
+            </div>
+          </a>
+        </li>
+
+        <!-- Conversation 3 -->
+        <li>
+          <a href="#chat-android" class="px-xl py-lg flex items-center gap-md hover:bg-light-surface-secondary transition-colors duration-tap ease-tap">
+            <div class="relative shrink-0">
+              <span class="w-12 h-12 rounded-md bg-success-tint text-light-success flex items-center justify-center" aria-hidden="true">
+                <i data-lucide="smartphone" class="w-6 h-6"></i>
+              </span>
+              <span class="absolute -bottom-0.5 -right-0.5 w-3 h-3 rounded-full bg-light-success border-2 border-light-surface" aria-label="Online"></span>
+            </div>
+            <div class="flex-1 min-w-0 flex flex-col gap-xs">
+              <div class="flex items-center justify-between gap-sm">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Galaxy S24 Ultra</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-muted tabular-nums">Yesterday</span>
+              </div>
+              <div class="flex items-center justify-between gap-sm">
+                <p data-design-text-token="body-md" class="text-body-md text-light-on-surface-muted truncate">Voice memo • 0:24</p>
+              </div>
+            </div>
+          </a>
+        </li>
+
+        <!-- Conversation 4 -->
+        <li>
+          <a href="#chat-iphone" class="px-xl py-lg flex items-center gap-md hover:bg-light-surface-secondary transition-colors duration-tap ease-tap">
+            <div class="relative shrink-0">
+              <span class="w-12 h-12 rounded-md bg-light-surface-secondary text-light-on-surface-muted flex items-center justify-center" aria-hidden="true">
+                <i data-lucide="smartphone" class="w-6 h-6"></i>
+              </span>
+            </div>
+            <div class="flex-1 min-w-0 flex flex-col gap-xs">
+              <div class="flex items-center justify-between gap-sm">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">iPhone 16 Pro</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-muted tabular-nums">Dec 2</span>
+              </div>
+              <div class="flex items-center justify-between gap-sm">
+                <p data-design-text-token="body-md" class="text-body-md text-light-on-surface-muted truncate">Flight_Itinerary.pdf delivered</p>
+              </div>
+            </div>
+          </a>
+        </li>
+      </ul>
+    </main>
+
+    <!-- Floating Bottom Navigation Bar -->
+    <nav aria-label="Main navigation" class="fixed bottom-lg left-xl right-xl z-30">
+      <div class="rounded-2xl bg-light-surface border border-light-divider shadow-md px-md py-sm grid grid-cols-4 items-center">
+        <a href="#home" class="flex flex-col items-center justify-center gap-xs py-xs text-light-on-surface-muted hover:text-light-on-surface">
+          <i data-lucide="home" class="w-5 h-5" aria-hidden="true"></i>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Home</span>
+        </a>
+        <a href="#messages" aria-current="page" class="flex flex-col items-center justify-center gap-xs py-xs text-light-primary">
+          <i data-lucide="message-circle" class="w-5 h-5" aria-hidden="true"></i>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Messages</span>
+        </a>
+        <a href="#share" class="flex flex-col items-center justify-center gap-xs py-xs text-light-on-surface-muted hover:text-light-on-surface">
+          <i data-lucide="send" class="w-5 h-5" aria-hidden="true"></i>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Share</span>
+        </a>
+        <a href="#settings" class="flex flex-col items-center justify-center gap-xs py-xs text-light-on-surface-muted hover:text-light-on-surface">
+          <i data-lucide="settings" class="w-5 h-5" aria-hidden="true"></i>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Settings</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+
+</body></html>

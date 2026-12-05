@@ -1,0 +1,209 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ECO FX — Pairing Approval (Dark)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-orange': '#FF6A13',
+        'brand-orange-light': '#FF8A3D',
+        'brand-orange-deep': '#D94E00',
+        'brand-yellow': '#FFD23F',
+        'orange-tint': '#FFEDE7',
+        'orange-tint-dark': '#361E12',
+        'yellow-tint': '#FFEFCC',
+        'success-tint': '#E6F5EE',
+        'error-tint': '#FDECEB',
+        'info-tint': '#EBF3FC',
+        'light-background': '#FAF8F6',
+        'light-surface': '#FFFFFF',
+        'light-surface-secondary': '#F4F1EE',
+        'light-on-surface': '#242321',
+        'light-on-surface-muted': '#76716C',
+        'light-primary': '#C54600',
+        'light-on-primary': '#FFFFFF',
+        'light-brand-accent': '#FF6A13',
+        'light-divider': '#EEEAE6',
+        'light-success': '#287A55',
+        'light-error': '#B74843',
+        'light-info': '#3E78BE',
+        'dark-background': '#171615',
+        'dark-surface': '#232220',
+        'dark-surface-secondary': '#2B2927',
+        'dark-on-surface': '#F8F6F3',
+        'dark-on-surface-muted': '#A6A19B',
+        'dark-primary': '#FF7830',
+        'dark-on-primary': '#171615',
+        'dark-brand-accent': '#FF7830',
+        'dark-divider': '#393633',
+        'dark-success': '#49BA83',
+        'dark-error': '#F16A61',
+        'dark-info': '#75A9EC',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '22px',
+        '2xl': '26px',
+        'header': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        '3xl': '32px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'tap': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'tap': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'tap': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>document.addEventListener('DOMContentLoaded', () => lucide.createIcons());</script>
+</head>
+<body class="bg-dark-background text-dark-on-surface font-body antialiased">
+  <div class="min-h-[884px] bg-dark-background pb-2xl flex flex-col justify-between" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <div>
+      <!-- Header -->
+      <header class="px-xl pt-md pb-lg bg-dark-background">
+        <div class="flex items-center justify-between mb-xl">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg tabular-nums text-dark-on-surface">9:41</span>
+          <div class="flex items-center gap-sm text-dark-on-surface" aria-hidden="true">
+            <i data-lucide="signal" class="w-4 h-4"></i>
+            <i data-lucide="wifi" class="w-4 h-4"></i>
+            <i data-lucide="battery-full" class="w-4 h-4"></i>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between">
+          <a href="#home" aria-label="Close" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface border border-dark-divider text-dark-on-surface hover:bg-dark-surface-secondary">
+            <i data-lucide="x" class="w-5 h-5" aria-hidden="true"></i>
+          </a>
+          <div class="inline-flex items-center gap-xs rounded-full bg-dark-surface border border-dark-divider px-md py-xs">
+            <i data-lucide="shield-check" class="w-4 h-4 text-dark-primary" aria-hidden="true"></i>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">Security check</span>
+          </div>
+          <div class="w-10" aria-hidden="true"></div>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main class="px-xl flex flex-col gap-2xl pt-md">
+        <!-- Requesting Device Card -->
+        <section class="rounded-2xl bg-dark-surface border border-dark-divider p-2xl flex flex-col items-center text-center gap-lg">
+          <div class="w-24 h-24 rounded-2xl bg-orange-tint-dark text-dark-primary flex items-center justify-center">
+            <i data-lucide="smartphone" class="w-12 h-12" aria-hidden="true"></i>
+          </div>
+
+          <div class="flex flex-col gap-xs">
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-dark-on-surface text-balance">New device requesting access</h1>
+            <p data-design-text-token="body-md" class="text-body-md text-dark-on-surface-muted text-pretty">Verify this is your device before adding it to Studio Ecosystem.</p>
+          </div>
+
+          <dl class="w-full rounded-xl bg-dark-surface-secondary border border-dark-divider divide-y divide-dark-divider text-left">
+            <div class="px-lg py-md flex items-center justify-between">
+              <dt data-design-text-token="body-md" class="text-body-md text-dark-on-surface-muted">Device name</dt>
+              <dd data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface">Pixel 9 Pro</dd>
+            </div>
+            <div class="px-lg py-md flex items-center justify-between">
+              <dt data-design-text-token="body-md" class="text-body-md text-dark-on-surface-muted">Platform</dt>
+              <dd data-design-text-token="body-md" class="text-body-md text-dark-on-surface">Android 15</dd>
+            </div>
+            <div class="px-lg py-md flex items-center justify-between">
+              <dt data-design-text-token="body-md" class="text-body-md text-dark-on-surface-muted">Requested</dt>
+              <dd data-design-text-token="body-md" class="text-body-md text-dark-on-surface tabular-nums">Today, 9:41 AM</dd>
+            </div>
+          </dl>
+        </section>
+
+        <!-- State Switcher for Approved / Expired -->
+        <section class="flex flex-col gap-sm">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface-muted">Request state</span>
+            <div class="flex items-center gap-xs">
+              <button type="button" onclick="setApprovalStateDark(&#39;pending&#39;)" class="rounded-sm bg-dark-surface border border-dark-divider px-sm py-xs text-label-sm font-label text-dark-on-surface">Pending</button>
+              <button type="button" onclick="setApprovalStateDark(&#39;approved&#39;)" class="rounded-sm bg-dark-surface border border-dark-divider px-sm py-xs text-label-sm font-label text-dark-on-surface">Approved</button>
+              <button type="button" onclick="setApprovalStateDark(&#39;expired&#39;)" class="rounded-sm bg-dark-surface border border-dark-divider px-sm py-xs text-label-sm font-label text-dark-on-surface">Expired</button>
+            </div>
+          </div>
+
+          <div id="approval-approved-dark" class="hidden rounded-xl bg-dark-surface border border-dark-success p-lg flex items-center gap-md">
+            <i data-lucide="check-circle-2" class="w-5 h-5 text-dark-success shrink-0" aria-hidden="true"></i>
+            <span data-design-text-token="body-md" class="text-body-md text-dark-success">Already approved. Pixel 9 Pro is now part of your ecosystem.</span>
+          </div>
+
+          <div id="approval-expired-dark" class="hidden rounded-xl bg-dark-surface border border-dark-error p-lg flex items-center gap-md">
+            <i data-lucide="clock" class="w-5 h-5 text-dark-error shrink-0" aria-hidden="true"></i>
+            <span data-design-text-token="body-md" class="text-body-md text-dark-error">This pairing request has expired. Start a new pairing from Add device.</span>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- Bottom Action Buttons -->
+    <footer id="approval-actions-dark" class="px-xl pt-lg flex flex-col gap-md">
+      <button data-component-id="button-primary-dark" data-component-type="button" data-component-variant="primary" type="button" onclick="setApprovalStateDark(&#39;approved&#39;)" class="w-full rounded-lg bg-dark-primary px-xl py-lg text-dark-on-primary font-label text-label-lg hover:opacity-95 transition-colors duration-tap ease-tap">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Approve device</span>
+      </button>
+
+      <button data-component-id="button-secondary-dark" data-component-type="button" data-component-variant="secondary" type="button" class="w-full rounded-lg bg-dark-surface border border-dark-divider px-xl py-lg text-dark-on-surface font-label text-label-lg hover:bg-dark-surface-secondary transition-colors duration-tap ease-tap">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Reject request</span>
+      </button>
+    </footer>
+
+  </div>
+
+  <script>
+    function setApprovalStateDark(state) {
+      document.getElementById('approval-approved-dark').classList.toggle('hidden', state !== 'approved');
+      document.getElementById('approval-expired-dark').classList.toggle('hidden', state !== 'expired');
+      document.getElementById('approval-actions-dark').classList.toggle('hidden', state !== 'pending');
+    }
+  </script>
+
+
+</body></html>

@@ -1,0 +1,229 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ECO FX — Add Device (Dark)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-orange': '#FF6A13',
+        'brand-orange-light': '#FF8A3D',
+        'brand-orange-deep': '#D94E00',
+        'brand-yellow': '#FFD23F',
+        'orange-tint': '#FFEDE7',
+        'orange-tint-dark': '#361E12',
+        'yellow-tint': '#FFEFCC',
+        'success-tint': '#E6F5EE',
+        'error-tint': '#FDECEB',
+        'info-tint': '#EBF3FC',
+        'light-background': '#FAF8F6',
+        'light-surface': '#FFFFFF',
+        'light-surface-secondary': '#F4F1EE',
+        'light-on-surface': '#242321',
+        'light-on-surface-muted': '#76716C',
+        'light-primary': '#C54600',
+        'light-on-primary': '#FFFFFF',
+        'light-brand-accent': '#FF6A13',
+        'light-divider': '#EEEAE6',
+        'light-success': '#287A55',
+        'light-error': '#B74843',
+        'light-info': '#3E78BE',
+        'dark-background': '#171615',
+        'dark-surface': '#232220',
+        'dark-surface-secondary': '#2B2927',
+        'dark-on-surface': '#F8F6F3',
+        'dark-on-surface-muted': '#A6A19B',
+        'dark-primary': '#FF7830',
+        'dark-on-primary': '#171615',
+        'dark-brand-accent': '#FF7830',
+        'dark-divider': '#393633',
+        'dark-success': '#49BA83',
+        'dark-error': '#F16A61',
+        'dark-info': '#75A9EC',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '22px',
+        '2xl': '26px',
+        'header': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        '3xl': '32px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'tap': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'tap': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'tap': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>document.addEventListener('DOMContentLoaded', () => lucide.createIcons());</script>
+</head>
+<body class="bg-dark-background text-dark-on-surface font-body antialiased">
+  <div class="min-h-[884px] bg-dark-background pb-2xl flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Header -->
+    <header class="px-xl pt-md pb-lg bg-dark-background">
+      <div class="flex items-center justify-between mb-xl">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg tabular-nums text-dark-on-surface">9:41</span>
+        <div class="flex items-center gap-sm text-dark-on-surface" aria-hidden="true">
+          <i data-lucide="signal" class="w-4 h-4"></i>
+          <i data-lucide="wifi" class="w-4 h-4"></i>
+          <i data-lucide="battery-full" class="w-4 h-4"></i>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-md mb-lg">
+        <a href="#devices" aria-label="Back to devices" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface border border-dark-divider text-dark-on-surface hover:bg-dark-surface-secondary shrink-0">
+          <i data-lucide="arrow-left" class="w-5 h-5" aria-hidden="true"></i>
+        </a>
+        <div class="flex flex-col">
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-dark-on-surface">Connect a device</h1>
+          <p data-design-text-token="body-md" class="text-body-md text-dark-on-surface-muted">Bring another device into your ecosystem.</p>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="px-xl flex flex-col gap-2xl">
+
+      <!-- Two Devices Communicating Illustration -->
+      <section class="rounded-2xl bg-dark-surface border border-dark-divider p-2xl flex flex-col items-center gap-lg">
+        <div class="flex items-center justify-center gap-lg w-full py-md">
+          <div class="w-16 h-16 rounded-xl bg-orange-tint-dark border border-dark-divider flex items-center justify-center text-dark-primary">
+            <i data-lucide="smartphone" class="w-8 h-8" aria-hidden="true"></i>
+          </div>
+
+          <div class="flex items-center gap-xs text-dark-primary" aria-hidden="true">
+            <span class="w-2 h-2 rounded-full bg-dark-primary"></span>
+            <span class="w-6 h-0.5 bg-dark-primary"></span>
+            <i data-lucide="radio" class="w-5 h-5"></i>
+            <span class="w-6 h-0.5 bg-dark-primary"></span>
+            <span class="w-2 h-2 rounded-full bg-dark-primary"></span>
+          </div>
+
+          <div class="w-16 h-16 rounded-xl bg-dark-surface-secondary border border-dark-divider flex items-center justify-center text-dark-on-surface">
+            <i data-lucide="laptop" class="w-8 h-8" aria-hidden="true"></i>
+          </div>
+        </div>
+
+        <p data-design-text-token="body-md" class="text-body-md text-dark-on-surface-muted text-center text-pretty">
+          Open ECO FX on the device you want to add, then choose a pairing method below to establish an encrypted link.
+        </p>
+      </section>
+
+      <!-- Connection Methods -->
+      <section aria-labelledby="methods-heading" class="flex flex-col gap-md">
+        <h2 id="methods-heading" data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Pairing methods</h2>
+
+        <button type="button" class="rounded-2xl bg-dark-surface border border-dark-divider p-xl flex items-center gap-lg text-left hover:bg-dark-surface-secondary transition-colors duration-tap ease-tap">
+          <span class="w-12 h-12 rounded-lg bg-orange-tint-dark text-dark-primary flex items-center justify-center shrink-0" aria-hidden="true">
+            <i data-lucide="qr-code" class="w-6 h-6"></i>
+          </span>
+          <div class="flex-1 min-w-0 flex flex-col gap-xs">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Scan QR code</span>
+            <span data-design-text-token="body-md" class="text-body-md text-dark-on-surface-muted">Use your camera to scan the live code on your other screen.</span>
+          </div>
+          <i data-lucide="chevron-right" class="w-5 h-5 text-dark-on-surface-muted shrink-0" aria-hidden="true"></i>
+        </button>
+
+        <button type="button" class="rounded-2xl bg-dark-surface border border-dark-divider p-xl flex items-center gap-lg text-left hover:bg-dark-surface-secondary transition-colors duration-tap ease-tap">
+          <span class="w-12 h-12 rounded-lg bg-orange-tint-dark text-dark-primary flex items-center justify-center shrink-0" aria-hidden="true">
+            <i data-lucide="key-round" class="w-6 h-6"></i>
+          </span>
+          <div class="flex-1 min-w-0 flex flex-col gap-xs">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Enter pairing code</span>
+            <span data-design-text-token="body-md" class="text-body-md text-dark-on-surface-muted">Type the temporary verification code shown on your other device.</span>
+          </div>
+          <i data-lucide="chevron-right" class="w-5 h-5 text-dark-on-surface-muted shrink-0" aria-hidden="true"></i>
+        </button>
+      </section>
+
+      <!-- Pairing State Preview -->
+      <section aria-labelledby="status-heading" class="flex flex-col gap-sm">
+        <div class="flex items-center justify-between">
+          <h2 id="status-heading" data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface-muted">Connection status</h2>
+          <div class="flex items-center gap-xs">
+            <button type="button" onclick="setPairingStateDark(&#39;waiting&#39;)" class="rounded-sm bg-dark-surface-secondary px-sm py-xs text-label-sm font-label text-dark-on-surface">Waiting</button>
+            <button type="button" onclick="setPairingStateDark(&#39;error&#39;)" class="rounded-sm bg-dark-surface-secondary px-sm py-xs text-label-sm font-label text-dark-on-surface">Error</button>
+          </div>
+        </div>
+
+        <div id="state-waiting-dark" class="rounded-xl bg-dark-surface border border-dark-divider p-lg flex items-center gap-md">
+          <span class="w-9 h-9 rounded-full bg-orange-tint-dark text-dark-primary flex items-center justify-center shrink-0" aria-hidden="true">
+            <i data-lucide="loader" class="w-4 h-4"></i>
+          </span>
+          <div class="flex flex-col">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface">Waiting for nearby device...</span>
+            <span data-design-text-token="body-md" class="text-body-md text-dark-on-surface-muted">Keep both devices connected to the internet.</span>
+          </div>
+        </div>
+
+        <div id="state-error-dark" class="hidden rounded-xl bg-dark-surface border border-dark-error p-lg flex items-center gap-md">
+          <span class="w-9 h-9 rounded-full bg-dark-surface-secondary text-dark-error flex items-center justify-center shrink-0" aria-hidden="true">
+            <i data-lucide="alert-circle" class="w-4 h-4"></i>
+          </span>
+          <div class="flex flex-col">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-dark-error">Unable to reach device</span>
+            <span data-design-text-token="body-md" class="text-body-md text-dark-on-surface-muted">Check your internet connection and try again.</span>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    function setPairingStateDark(state) {
+      document.getElementById('state-waiting-dark').classList.toggle('hidden', state !== 'waiting');
+      document.getElementById('state-error-dark').classList.toggle('hidden', state !== 'error');
+    }
+  </script>
+
+
+</body></html>
